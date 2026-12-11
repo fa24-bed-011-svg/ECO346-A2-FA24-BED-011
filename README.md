@@ -12,3 +12,10 @@ Mexico's world rankings under the three development indices are:
 
 **QUESTION#02**
 The Spearman correlation heatmap shows that female labour force participation is the least correlated indicator with the other seven indicators. Its correlation values are close to zero, suggesting that it captures a relatively independent dimension of development. Including it in a composite index can therefore provide additional information and affect country rankings. Zimbabwe provides an example of a different development profile. Despite having relatively low GDP per capita, tertiary enrollment and internet use, it has comparatively high female labour force participation. This departure shows that countries do not always follow the general development pattern. I selected small multiples because they make it easy to compare the six indicators within each country. However, comparing the same indicator across all six countries is less convenient because the profiles appear in separate panels.
+### Figure 2a: Spearman Correlation Heatmap
+
+![Figure 2a](figures/Figure2a_Spearman_Heatmap.svg)
+
+### Figure 2b: Development Profiles of Six Countries
+
+![Figure 2b](figures/Figure2b_Country_Profiles.svg)
