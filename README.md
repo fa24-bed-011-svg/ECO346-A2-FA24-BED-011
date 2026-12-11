@@ -31,3 +31,22 @@ In the last five years (2018–2022), the centered moving average and HP trend s
 ![Figure 3: Mexico GDP per Capita](figures/Figure3_Mexico_Four_Panels.svg)
 **Base Year:** 2000
 **Average Annual GDP per Capita Growth Rate (1950–2022):** 2.13%
+
+### Question 4: Interpretation
+
+The standard deviation of log GDP per capita increased from 0.94 in 1950 to 1.19 in 2022 for the six selected countries. This indicates overall divergence, meaning that income differences among these countries increased. The same pattern appears across all 141 countries, where the standard deviation increased from 0.94 to 1.27. Therefore, the world as a whole also experienced overall divergence.
+Figure 4b provides an event-time comparison by aligning countries around their GDP per capita doubling year. Unlike Figure 4a, which shows historical trends using calendar years, Figure 4b makes it easier to compare how countries performed before and after reaching twice their initial income level.
+However, the six selected countries are only a small group and may not represent all countries. Therefore, conclusions based on these six countries should not be generalized to the entire world.
+**Mexico's Doubling Year:** 1972
+**Standard Deviation of Log GDP per Capita (Six Countries):**
+- 1950: 0.94
+- 2022: 1.19
+
+### Figure 4a: World GDP per Capita Trajectories
+![Figure 4a](figures/Figure4a_World_Trajectories.svg)
+
+### Figure 4b: GDP per Capita Around the Doubling Year
+![Figure 4b](figures/Figure4b_Event_Time.svg)
+
+### Figure 4c: Sigma Convergence
+![Figure 4c](figures/Figure4c_Sigma_Convergence.svg)
