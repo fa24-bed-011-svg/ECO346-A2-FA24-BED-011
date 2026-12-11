@@ -6,9 +6,9 @@ Mexico's world rankings under the three development indices are:
 I1 (Arithmetic Mean): 75th
 I2 (Geometric Mean): 76th
 I3 (Including Female Labour Force Participation): 76th
-### Figure 1: Development Index Rankings of Six Countries
 
-![Development Index Rankings](figures/Figure1_Country_Rankings.svg)
+### Figure 1: Development Index Rankings of Six Countries
+![Figure 1 - Updated Country Rankings](figures/Figure1_Country_Rankings.svg)
 
 **QUESTION#02**
 The Spearman correlation heatmap shows that female labour force participation is the least correlated indicator with the other seven indicators. Its correlation values are close to zero, suggesting that it captures a relatively independent dimension of development. Including it in a composite index can therefore provide additional information and affect country rankings. Zimbabwe provides an example of a different development profile. Despite having relatively low GDP per capita, tertiary enrollment and internet use, it has comparatively high female labour force participation. This departure shows that countries do not always follow the general development pattern. I selected small multiples because they make it easy to compare the six indicators within each country. However, comparing the same indicator across all six countries is less convenient because the profiles appear in separate panels.
