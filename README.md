@@ -19,3 +19,15 @@ The Spearman correlation heatmap shows that female labour force participation is
 ### Figure 2b: Development Profiles of Six Countries
 
 ![Figure 2b](figures/Figure2b_Country_Profiles.svg)
+
+### Question 3: Interpretation
+
+The logarithmic graph (Panel b) provides a truer picture of GDP per capita growth because it makes percentage changes and long-term growth patterns easier to understand. The linear graph shows absolute changes more clearly but may hide earlier fluctuations as GDP per capita increases over time.
+I selected 2000 as the base year because it provides a useful reference point for comparing GDP per capita over the period. The index value is 100 in 2000. Choosing a different base year would change the index values and reference point, but the underlying growth pattern would remain the same.
+In the last five years (2018–2022), the centered moving average and HP trend show slightly different patterns. The moving average was higher than the HP trend in 2018, while the two were almost equal in 2019. In 2020, the moving average was lower. It is unavailable for 2021 and 2022 because centered averages require future observations. The HP trend remains available and provides a smoother estimate of long-term movement.
+
+### Figure 3: Mexico GDP per Capita, 1950–2022
+
+![Figure 3: Mexico GDP per Capita](figures/Figure3_Mexico_Four_Panels.svg)
+**Base Year:** 2000
+**Average Annual GDP per Capita Growth Rate (1950–2022):** 2.13%
