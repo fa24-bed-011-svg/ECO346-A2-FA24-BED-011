@@ -35,8 +35,9 @@ In the last five years (2018–2022), the centered moving average and HP trend s
 ### Question 4: Interpretation
 
 The standard deviation of log GDP per capita increased from 0.94 in 1950 to 1.19 in 2022 for the six selected countries. This indicates overall divergence, meaning that income differences among these countries increased. The same pattern appears across all 141 countries, where the standard deviation increased from 0.94 to 1.27. Therefore, the world as a whole also experienced overall divergence.
-Figure 4b provides an event-time comparison by aligning countries around their GDP per capita doubling year. Unlike Figure 4a, which shows historical trends using calendar years, Figure 4b makes it easier to compare how countries performed before and after reaching twice their initial income level.
-However, the six selected countries are only a small group and may not represent all countries. Therefore, conclusions based on these six countries should not be generalized to the entire world.
+Figure 4a presents the historical GDP per capita paths using calendar years. However, it does not clearly show how countries' growth paths compare relative to their own doubling years. Figure 4b solves this problem by setting each country's doubling year as time zero and showing the ten years before and up to twenty-five years after that point. This makes it easier to compare countries at similar stages of their growth process.
+However, the six selected countries are only a small group and may not represent all countries. Their economic conditions and growth experiences differ, so conclusions based on this group should not be generalized to the entire world.
+
 **Mexico's Doubling Year:** 1972
 **Standard Deviation of Log GDP per Capita (Six Countries):**
 - 1950: 0.94
